@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+   
+}
+
+html,body {
+    height: 100%;
+    width: 100%;
+    background-color: pink;
+    
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    display: flex;
+}
+#right{
+    
+    height: 100%;
+    width: 10%;
+    background-color:aqua;
+}
+#left img{
+    height: 80%;
+    width: 80%;
+}
+#right img{
+    height: 100%;
+    width:100%;
+
+}
+#left{
+    height: 100%;
+    width:40%;
+    background-color:pink;
+    display: flex;
+}
+#centercontent{
+    height: 100%;
+    width: 50%;
+    background-color:skyblue;
+
+}
